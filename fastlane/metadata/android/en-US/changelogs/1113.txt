@@ -1,0 +1,4 @@
+### What's New
+
+- Fixed an issue where videos failed to load under certain conditions (YouTube)
+- Slightly improved video loading speed (YouTube)
