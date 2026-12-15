@@ -1,15 +1,15 @@
-NewPipe, reimagined: faster, more stable, and packed with more features.
+PipePipe is an open-source streaming client for Android that puts you in control. Watch YouTube, BiliBili and NicoNico ad-free, or add more services with plugins.
 
-<b>Beyond NewPipe</b>
+<b>Make the player feel like yours</b>
+Customize gestures for seeking, playback speed, volume and brightness. Listen in the background, watch in a floating player or download entire playlists for offline use.
 
-* SponsorBlock (YouTube & BiliBili)
-* ReturnYouTubeDislike
-* Bullet comments / Live Chats
-* Search filters
-* Search & sort in local playlists
-* Filter out unwanted items by keywords/channels/...
-* Music player mode & Background playing
-* Sleep timer
-* Fullscreen gestures
-* Login to watch restricted / premium contents
-* … and many minor improvements
+<b>Control what you see</b>
+Hide Shorts, block channels and filter videos or comments by keyword. Skip sponsored segments with SponsorBlock on YouTube and BiliBili. On YouTube, replace clickbait titles and thumbnails with DeArrow and see dislike counts with Return YouTube Dislike.
+
+<b>Your history, yours to keep</b>
+Keep your watch and search history on your device. Find a video you watched years ago by filtering your history by date. Schedule automatic backups of your entire database.
+
+<b>A place for everything, in your own order</b>
+Group subscriptions, search and sort your playlists, drag videos into place or select several at once. Your library lives on your device, with no sign-in required.
+
+PipePipe started as a fork of NewPipe in 2022 and has been developed independently ever since.

@@ -1,1 +1,1 @@
-A FLOSS Android app to let you browse YouTube, NicoNico and BiliBili freely.
+A customizable streaming client for YouTube, BiliBili, NicoNico and more
