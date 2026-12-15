@@ -87,9 +87,9 @@ Start with the [Plugin Template](https://github.com/InfinityLoop1308/PipePipePlu
 
 If you find PipePipe useful, please consider becoming a supporter on Ko-fi. Your support is important to me and helps me add more exciting new features. Every bit counts! 😇
 
-* Ko-fi (recommended): `https://ko-fi.com/pipepipe`
-* Liberapay: `https://liberapay.com/PipePipe`
-* Crypto: `https://donation.pipepipe.dev/crypto`
+* Ko-fi (recommended): https://ko-fi.com/pipepipe
+* Liberapay: https://liberapay.com/PipePipe
+* Crypto: https://donation.pipepipe.dev/crypto
 
 ## Community
 
