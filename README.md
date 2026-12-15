@@ -54,8 +54,6 @@ An open-source Android streaming client that puts you in control.</h4>
 
 ## Screenshots
 
-[![Spring in the landscape player](assets/player-landscape.png)](assets/player-landscape.png)
-
 | Video player | YouTube live chat | Search filters |
 | :---: | :---: | :---: |
 | [<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/01-player.png" alt="Spring by Blender Studio with related videos" width="248">](fastlane/metadata/android/en-US/images/phoneScreenshots/01-player.png) | [<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/02-live-chat.png" alt="Chat replay from a Gawr Gura livestream on YouTube" width="248">](fastlane/metadata/android/en-US/images/phoneScreenshots/02-live-chat.png) | [<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/03-search.png" alt="YouTube search filters with video duration options expanded" width="248">](fastlane/metadata/android/en-US/images/phoneScreenshots/03-search.png) |
@@ -90,7 +88,7 @@ Start with the [Plugin Template](https://github.com/InfinityLoop1308/PipePipePlu
 
 If you find PipePipe useful, please consider becoming a supporter on Ko-fi. Your support is important to me and helps me add more exciting new features. Every bit counts! 😇
 
-* Ko-fi: `https://ko-fi.com/pipepipe`
+* Ko-fi (recommended): `https://ko-fi.com/pipepipe`
 * Liberapay: `https://liberapay.com/PipePipe`
 * Crypto: `https://donation.pipepipe.dev/crypto`
 
