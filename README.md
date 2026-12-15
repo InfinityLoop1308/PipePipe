@@ -62,7 +62,6 @@ An open-source Android streaming client that puts you in control.</h4>
 | **Gesture controls** | **Content filters** | **Service plugins** |
 | [<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/07-gestures.png" alt="Gesture settings for volume, brightness, seeking and playback speed" width="248">](fastlane/metadata/android/en-US/images/phoneScreenshots/07-gestures.png) | [<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/08-filters.png" alt="Filters for keywords, channels, Shorts and paid videos" width="248">](fastlane/metadata/android/en-US/images/phoneScreenshots/08-filters.png) | [<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/09-plugins.png" alt="SoundCloud installed and more services available from plugin repositories" width="248">](fastlane/metadata/android/en-US/images/phoneScreenshots/09-plugins.png) |
 
-Captured on Android 17. Featured films by [Blender Studio](https://studio.blender.org/films/).
 
 ## About PipePipe
 
