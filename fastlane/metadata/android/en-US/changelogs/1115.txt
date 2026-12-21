@@ -1,0 +1,29 @@
+This hotfix fixes a bug that caused issues with refreshing the YouTube feed, as well as a bug causing unexpected app lag. Below is the changelog for v5.7.0:
+
+### New Features
+
+- Significantly improved subscription update speed and reduced memory usage
+- Added support for sorting comments
+- Added support for YouTube Stable Volume (enable in Advanced Settings)
+- Downloaded files now embed the video title, uploader, and thumbnail
+- Added support for embedding SponsorBlock segments as chapters in downloaded files
+
+### Bug Fixes
+
+- Fixed an issue where all YouTube videos failed to play under certain conditions
+- Fixed an issue where downloading YouTube videos could sometimes select the wrong audio track
+- Fixed abnormal player page UI under certain conditions
+- Fixed audio/video out-of-sync issues in the player under certain conditions
+- Fixed an issue where background playback volume failed to restore after receiving a notification
+- Fixed an issue where long-pressing to fast-forward during a livestream could cause abnormal playback speed
+- Fixed an issue where YouTube video quality dropped to the lowest setting and could not be switched under certain conditions
+- Fixed an issue where channel group icons could sometimes change unexpectedly
+- Fixed abnormal thumbnail display for NicoNico
+- Fixed several crashes occurring under specific conditions
+
+### Behavior Changes
+
+- Improved error display and wording
+- Improved thumbnail display for vertical videos
+- Collapsed parent comments of replies by default
+- Removed the now-unavailable BiliBili SponsorBlock
