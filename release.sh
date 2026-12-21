@@ -1,8 +1,11 @@
+#!/bin/sh
+set -e
+
 cd PipePipeClient
-git pull
+git pull --ff-only origin dev
 git push git@codeberg.org:NullPointerException/PipePipeClient.git
 cd ../PipePipeExtractor
-git pull
+git pull --ff-only origin main
 git push git@codeberg.org:NullPointerException/PipePipeExtractor.git
 cd ..
 if [ -n "$1" ]; then
