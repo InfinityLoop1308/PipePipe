@@ -1,14 +1,18 @@
 Thanks for your interest in contributing to the translation!
 
-We use AI to support translation in the following languages:
-Simplified Chinese, Traditional Chinese, Japanese, Vietnamese, French, German, Italian, Spanish
+We use AI to help maintain translations for [some languages](https://github.com/InfinityLoop1308/PipePipeClient/blob/dev/translator.py#L255-L265). Corrections and improvements from native speakers are always welcome.
 
-DO NOT modify \n, " and other "strange" symbols - they are used for formatting. Only change the text part, unless you know what you are doing!
+## Improving an existing translation
 
-If you want to modify a translation already supported by AI:
-1. Find the translation file corresponding to your language, for example, Japanese is [app/src/main/res/values-ja/strings.xml](https://github.com/InfinityLoop1308/PipePipeClient/blob/dev/app/src/main/res/values-ja/strings.xml).
-2. Click "Fork and edit this file"
-3. Make sure to only change the translation of problematic entries, keep other entries unchanged, and do not change the order of entries.
-4. Save & make a pull request (will be done automatically)
+1. Find the translation file corresponding to your language in [app/src/main/res](https://github.com/InfinityLoop1308/PipePipeClient/tree/dev/app/src/main/res). For example, the Japanese translation is in [values-ja/strings.xml](https://github.com/InfinityLoop1308/PipePipeClient/blob/dev/app/src/main/res/values-ja/strings.xml).
+2. Click "Fork and edit this file".
+3. Make your changes and submit a pull request.
 
-If you want to modify a translation not supported by AI, please use `translator.py` for an initial translation and then polish it to ensure the correctness of the format and order. It is recommended to open an issue and contact me before deciding on the translation.
+Please keep the following in mind:
+- Only modify the entries that need correction. Keep other entries and their order unchanged.
+- Do not modify string names, formatting placeholders (e.g. `%1$s`, `%d`) or escape sequences (e.g. `\n`, `\"`).
+- If you use AI-assisted translation, please review the results before submitting.
+
+## Adding a new language
+
+Please [open an issue](https://github.com/InfinityLoop1308/PipePipe/issues/new) to discuss it with me before starting the translation.
