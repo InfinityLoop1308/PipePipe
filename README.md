@@ -89,7 +89,7 @@ If you find PipePipe useful, please consider becoming a supporter on Ko-fi. Your
 
 * Ko-fi (recommended): https://ko-fi.com/pipepipe
 * Liberapay: https://liberapay.com/PipePipe
-* Crypto: https://donation.pipepipe.dev/crypto
+* Crypto: https://donate.pipepipe.dev/crypto
 
 ## Community
 
