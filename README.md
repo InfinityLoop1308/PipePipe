@@ -77,7 +77,7 @@ For code contributions, submit your PR to the corresponding repository:
 
 * [PipePipeClient](https://github.com/InfinityLoop1308/PipePipeClient) - Android client
 * [PipePipeExtractor](https://github.com/InfinityLoop1308/PipePipeExtractor) - Core service extraction
-* [builtin-plugins](https://github.com/InfinityLoop1308/builtin-plugins) - Built-in service plugins
+* [builtin-plugins](https://github.com/InfinityLoop1308/PipePipe-builtin-plugins) - Built-in service plugins
 
 ### Add a streaming service
 
