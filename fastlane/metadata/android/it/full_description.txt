@@ -1,0 +1,15 @@
+PipePipe è un’app di streaming open source per Android che ti lascia scegliere come guardare i video. Guarda YouTube, BiliBili e NicoNico senza pubblicità o aggiungi altri servizi tramite plugin.
+
+<b>Un lettore su misura per te</b>
+Personalizza i gesti per andare avanti e indietro nei video e regolare la velocità di riproduzione, il volume e la luminosità. Ascolta in sottofondo, guarda i video in una finestra mobile o scarica intere playlist per guardarle offline.
+
+<b>Scegli cosa vedere</b>
+Nascondi gli Shorts, blocca i canali e filtra video e commenti per parola chiave. Con SponsorBlock puoi saltare i segmenti sponsorizzati su YouTube e BiliBili. Su YouTube puoi anche sostituire titoli e miniature acchiappaclic con DeArrow e vedere il numero di «Non mi piace» con Return YouTube Dislike.
+
+<b>La tua cronologia resta con te</b>
+Conserva sul tuo dispositivo la cronologia delle visualizzazioni e delle ricerche. Filtrala per data per ritrovare un video che hai visto anni fa. Programma il backup automatico dell’intero database.
+
+<b>Organizza la raccolta a modo tuo</b>
+Raggruppa le iscrizioni, cerca e ordina le playlist. Trascina i video per cambiarne l’ordine o selezionane più di uno alla volta. La raccolta rimane sul tuo dispositivo, senza bisogno di accedere a un account.
+
+PipePipe è nato nel 2022 come fork di NewPipe e da allora viene sviluppato in modo indipendente.

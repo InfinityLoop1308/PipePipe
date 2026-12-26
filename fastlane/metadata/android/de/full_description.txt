@@ -1,0 +1,15 @@
+PipePipe ist ein quelloffener Streaming-Client für Android. Du entscheidest, wie du Videos ansiehst. Genieße YouTube, BiliBili und NicoNico ohne Werbung oder füge über Plugins weitere Dienste hinzu.
+
+<b>Dein Player, deine Einstellungen</b>
+Lege fest, mit welchen Gesten du vor- und zurückspulst und Wiedergabegeschwindigkeit, Lautstärke und Helligkeit regelst. Höre im Hintergrund weiter, schau Videos in einem schwebenden Fenster an oder lade ganze Playlists für unterwegs herunter, um sie offline anzusehen.
+
+<b>Du entscheidest, was du siehst</b>
+Blende Shorts aus, blockiere Kanäle und filtere Videos und Kommentare nach Stichwörtern. Mit SponsorBlock überspringst du gesponserte Abschnitte auf YouTube und BiliBili. Auf YouTube kannst du mit DeArrow reißerische Titel und Vorschaubilder ersetzen und mit Return YouTube Dislike die Anzahl der Dislikes anzeigen lassen.
+
+<b>Dein Verlauf bleibt bei dir</b>
+Dein Wiedergabe- und Suchverlauf bleibt auf deinem Gerät. Filtere ihn nach Datum, um ein Video wiederzufinden, das du vor Jahren gesehen hast. Lege einen Zeitplan für automatische Sicherungen der gesamten Datenbank fest.
+
+<b>Deine Mediathek, deine Ordnung</b>
+Gruppiere deine Abos, durchsuche und sortiere deine Playlists. Ziehe Videos an die gewünschte Stelle oder wähle mehrere auf einmal aus. Deine Mediathek bleibt auf deinem Gerät. Du musst dich nicht anmelden.
+
+PipePipe entstand 2022 als Fork von NewPipe und wird seitdem unabhängig weiterentwickelt.
